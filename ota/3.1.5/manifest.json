@@ -1,12 +1,12 @@
 {
-  "id": "bb943499-1cbe-4994-8961-c45ac9cf414a",
-  "createdAt": "2026-12-10T13:31:14.635Z",
+  "id": "afe7d272-c97a-4a0b-8b33-e2b90051ced1",
+  "createdAt": "2026-12-10T22:58:27.292Z",
   "runtimeVersion": "3.1.5",
   "launchAsset": {
-    "key": "8q87zvSEWvkLAFVnCHAYxMZWbaq4KXeNoe4xAu2vf0I",
+    "key": "Qcn2qfpBJohUhmIr6dKk4CfsH6mM9JhLLOfPNl0v-pk",
     "contentType": "application/javascript",
-    "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/ota/3.1.5/_expo/static/js/android/entry-05caf345c235c1c1e87cec0d173448a7.hbc",
-    "hash": "8q87zvSEWvkLAFVnCHAYxMZWbaq4KXeNoe4xAu2vf0I",
+    "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/ota/3.1.5/_expo/static/js/android/entry-7117c4676442409e73bea4d9bf5d8e77.hbc",
+    "hash": "Qcn2qfpBJohUhmIr6dKk4CfsH6mM9JhLLOfPNl0v-pk",
     "fileExtension": ".hbc"
   },
   "assets": [
@@ -268,7 +268,10 @@
     "expoClient": {
       "name": "Mosphere",
       "slug": "mobile",
-      "version": "3.1.5"
+      "version": "3.1.5",
+      "android": {
+        "versionCode": 35
+      }
     }
   }
 }
