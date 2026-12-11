@@ -1,12 +1,12 @@
 {
-  "id": "fc8989a4-cbe6-46f9-8c61-ea3a052ee712",
-  "createdAt": "2026-12-11T00:27:27.120Z",
+  "id": "bde7baf3-75be-4c24-9813-0f22c245aa5b",
+  "createdAt": "2026-12-11T13:53:35.310Z",
   "runtimeVersion": "3.1.5",
   "launchAsset": {
-    "key": "9gDS1747vUPCOttt4sseE6mseQg5zk6KJzt9HaIONvQ",
+    "key": "y8CQTsJYrvlZUpI39nxDOd03LZKSCULIPgeJEXoAIU0",
     "contentType": "application/javascript",
-    "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/ota/3.1.5/_expo/static/js/android/entry-03992c3dce19e04a8626905e9809c416.hbc",
-    "hash": "9gDS1747vUPCOttt4sseE6mseQg5zk6KJzt9HaIONvQ",
+    "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/ota/3.1.5/_expo/static/js/android/entry-8901e09538237f45f3e55e571597d57c.hbc",
+    "hash": "y8CQTsJYrvlZUpI39nxDOd03LZKSCULIPgeJEXoAIU0",
     "fileExtension": ".hbc"
   },
   "assets": [
