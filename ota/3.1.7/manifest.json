@@ -1,12 +1,12 @@
 {
-  "id": "92556949-64c5-4382-970b-055c2c7636d6",
-  "createdAt": "2026-12-12T12:50:33.072Z",
+  "id": "fa0173a6-2021-40aa-b10d-a74aafd3923e",
+  "createdAt": "2026-12-12T13:43:33.862Z",
   "runtimeVersion": "3.1.7",
   "launchAsset": {
-    "key": "xA9QJTBCMyxiGYDsOnYLuNQdGtJI4zb4Sene02qEV8k",
+    "key": "YMHVZAgk_13YwPy2zDCyBNJfqXMJyfiXheXMbD0jnGg",
     "contentType": "application/javascript",
-    "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/ota/3.1.7/_expo/static/js/android/entry-acaccc439a41e3f4638cbaf6b67fac82.hbc",
-    "hash": "xA9QJTBCMyxiGYDsOnYLuNQdGtJI4zb4Sene02qEV8k",
+    "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/ota/3.1.7/_expo/static/js/android/entry-a9a38c032bd11c106c4eac56771a642d.hbc",
+    "hash": "YMHVZAgk_13YwPy2zDCyBNJfqXMJyfiXheXMbD0jnGg",
     "fileExtension": ".hbc"
   },
   "assets": [
@@ -247,13 +247,6 @@
       "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/ota/3.1.7/assets/c9e1b728db88df8c308ff13899d79e20",
       "hash": "LiOOz6lN0sT0AEuXYZjOnkEIBdIdfH_IZXwXdrDXUS4",
       "fileExtension": ".png"
-    },
-    {
-      "key": "Y3Glt8cszcO8SGukwmbGnLiIcrbLA6IYMIq-W8R3Z4s",
-      "contentType": "image/jpeg",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/ota/3.1.7/assets/edfbb144fd759add1478ad8d7b35b903",
-      "hash": "Y3Glt8cszcO8SGukwmbGnLiIcrbLA6IYMIq-W8R3Z4s",
-      "fileExtension": ".jpg"
     },
     {
       "key": "gfnFsyusJ2FFekmHURjGjyS-E5vdCDwf2wgpjMebQGw",
