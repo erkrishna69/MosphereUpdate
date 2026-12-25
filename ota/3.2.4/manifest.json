@@ -1,256 +1,256 @@
 {
-  "id": "b4c48f56-0eaa-4e18-b332-2aecdb87904b",
-  "createdAt": "2026-12-24T10:29:41.234Z",
+  "id": "c8668123-33eb-409b-8a6d-6018eb3794b3",
+  "createdAt": "2026-12-25T19:32:09.852Z",
   "runtimeVersion": "3.2.4",
   "launchAsset": {
-    "key": "AFHGDT_kY4KgzGmlM4fnx-JIW6HqIfUWKtAZzuQfJYY",
+    "key": "yiVMbPbZ4Qi98tiOgzc02xOv7fFymsMuLqMvHyDxVz0",
     "contentType": "application/javascript",
-    "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/_expo/static/js/android/entry-165a83f81850b9bad9a98fe9da2ce4a8.hbc",
-    "hash": "AFHGDT_kY4KgzGmlM4fnx-JIW6HqIfUWKtAZzuQfJYY"
+    "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/_expo/static/js/android/entry-2d8a4a1e7375a0b187fe816b59a0ae1c.hbc",
+    "hash": "yiVMbPbZ4Qi98tiOgzc02xOv7fFymsMuLqMvHyDxVz0"
   },
   "assets": [
     {
       "key": "972c2d6e182c5214d505d77c956b49f0",
       "contentType": "font/ttf",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/972c2d6e182c5214d505d77c956b49f0",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/972c2d6e182c5214d505d77c956b49f0",
       "hash": "3QNl89NV40yEIJc3_TXfT_4L6nM8yhImIFXA3Pa3U_w",
       "fileExtension": ".ttf"
     },
     {
       "key": "0a328cd9c1afd0afe8e3b1ec5165b1b4",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/0a328cd9c1afd0afe8e3b1ec5165b1b4",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/0a328cd9c1afd0afe8e3b1ec5165b1b4",
       "hash": "mtuMXvypMuK3MrKT2oE70uMZUiYwVrzp4lF_7A8LanY",
       "fileExtension": ".png"
     },
     {
       "key": "778ffc9fe8773a878e9c30a6304784de",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/778ffc9fe8773a878e9c30a6304784de",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/778ffc9fe8773a878e9c30a6304784de",
       "hash": "i2Gkx-9w3JJ1PwSUl2SC9m_UFQ7CPfx3KrZeEDc6-lU",
       "fileExtension": ".png"
     },
     {
       "key": "c79c3606a1cf168006ad3979763c7e0c",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/c79c3606a1cf168006ad3979763c7e0c",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/c79c3606a1cf168006ad3979763c7e0c",
       "hash": "kGZm3WiTRq2iMs42ia3vkHtCV_obWT8DY40rlJf2SIQ",
       "fileExtension": ".png"
     },
     {
       "key": "02bc1fa7c0313217bde2d65ccbff40c9",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/02bc1fa7c0313217bde2d65ccbff40c9",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/02bc1fa7c0313217bde2d65ccbff40c9",
       "hash": "_6fuRbdkBbpzkhSVAI99aMneY5X0tpQdsGNGX244IyA",
       "fileExtension": ".png"
     },
     {
       "key": "35ba0eaec5a4f5ed12ca16fabeae451d",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/35ba0eaec5a4f5ed12ca16fabeae451d",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/35ba0eaec5a4f5ed12ca16fabeae451d",
       "hash": "hM9es7ICUPaeDkczvrTaX0F_BoKJKlrRteYlcHU8IbE",
       "fileExtension": ".png"
     },
     {
       "key": "3cd68ccdb8938e3711da2e8831b85493",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/3cd68ccdb8938e3711da2e8831b85493",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/3cd68ccdb8938e3711da2e8831b85493",
       "hash": "yGu0he7mh-BsUA_EI09RpnhLRTDCrhHQx2SBEQvOMQU",
       "fileExtension": ".png"
     },
     {
       "key": "61ca7e64b7d605716c57706cef640b9a",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/61ca7e64b7d605716c57706cef640b9a",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/61ca7e64b7d605716c57706cef640b9a",
       "hash": "0Dpc16Zu8QxRR5FvnVh4stCgpa1G9AWjHNmWfvqlWv0",
       "fileExtension": ".png"
     },
     {
       "key": "aff2c65b39a296d4f7e96d0f58169170",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/aff2c65b39a296d4f7e96d0f58169170",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/aff2c65b39a296d4f7e96d0f58169170",
       "hash": "q1YT0s5w-mfFkm6DE1NmSUUZn8GV-m_nbF_jzsRS4xo",
       "fileExtension": ".png"
     },
     {
       "key": "d8e7601e3df962f83c62371ac14964d8",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/d8e7601e3df962f83c62371ac14964d8",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/d8e7601e3df962f83c62371ac14964d8",
       "hash": "xOVOagp95jaqFTN4-8YupKQWlb_t-Af5Dfexj_1zP2c",
       "fileExtension": ".png"
     },
     {
       "key": "0747a1317bbe9c6fc340b889ef8ab3ae",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/0747a1317bbe9c6fc340b889ef8ab3ae",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/0747a1317bbe9c6fc340b889ef8ab3ae",
       "hash": "IyXFOnPlTEOMu8YN_92LUT1HG6QuL1ZxPvQEuV4Mofw",
       "fileExtension": ".png"
     },
     {
       "key": "d84e297c3b3e49a614248143d53e40ca",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/d84e297c3b3e49a614248143d53e40ca",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/d84e297c3b3e49a614248143d53e40ca",
       "hash": "sbwYEMoj4sOM12lxxDWR1yYWEGEkDYt5KwV1cZbdtSg",
       "fileExtension": ".png"
     },
     {
       "key": "1190ab078c57159f4245a328118fcd9a",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/1190ab078c57159f4245a328118fcd9a",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/1190ab078c57159f4245a328118fcd9a",
       "hash": "y9-SE-VfZcSNB2rNhCO3ya7k8bgRAf9slaOMTNioZGE",
       "fileExtension": ".png"
     },
     {
       "key": "78c625386b4d0690b421eb0fc78f7b9c",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/78c625386b4d0690b421eb0fc78f7b9c",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/78c625386b4d0690b421eb0fc78f7b9c",
       "hash": "0FydMNefRaeOVYWi5-xnxqBqiD3ZE34dUFnoyHszznY",
       "fileExtension": ".png"
     },
     {
       "key": "4403c6117ec30c859bc95d70ce4a71d3",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/4403c6117ec30c859bc95d70ce4a71d3",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/4403c6117ec30c859bc95d70ce4a71d3",
       "hash": "unIvskv_CkxS5lbN8gXerFxd-F5briv20wcTvVDG1fc",
       "fileExtension": ".png"
     },
     {
       "key": "069d99eb1fa6712c0b9034a58c6b57dd",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/069d99eb1fa6712c0b9034a58c6b57dd",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/069d99eb1fa6712c0b9034a58c6b57dd",
       "hash": "UwD1C-NlnRfYzuho7E5sDT9OiZRP1YmdPCD2p2egRfU",
       "fileExtension": ".png"
     },
     {
       "key": "c3273c9e5321f20d1e42c2efae2578c4",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/c3273c9e5321f20d1e42c2efae2578c4",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/c3273c9e5321f20d1e42c2efae2578c4",
       "hash": "bI8Rv9HH4idp3BNcFuzQ4FO7VVVNqIuWEdnPcdEhNvE",
       "fileExtension": ".png"
     },
     {
       "key": "286d67d3f74808a60a78d3ebf1a5fb57",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/286d67d3f74808a60a78d3ebf1a5fb57",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/286d67d3f74808a60a78d3ebf1a5fb57",
       "hash": "XQdeDCh8T0RBtbXI_H6lzSfBG7YX7OoJdVlVvLGIkIM",
       "fileExtension": ".png"
     },
     {
       "key": "d1ea1496f9057eb392d5bbf3732a61b7",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/d1ea1496f9057eb392d5bbf3732a61b7",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/d1ea1496f9057eb392d5bbf3732a61b7",
       "hash": "wV7HKnTROVchGAgxPVw13rf3YGxtItvdzrAADU4FR60",
       "fileExtension": ".png"
     },
     {
       "key": "19eeb73b9593a38f8e9f418337fc7d10",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/19eeb73b9593a38f8e9f418337fc7d10",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/19eeb73b9593a38f8e9f418337fc7d10",
       "hash": "ppou21tsYLhDPVttI8afUgzNimAvP2DnmW5Ilxi8F1w",
       "fileExtension": ".png"
     },
     {
       "key": "ab19f4cbc543357183a20571f68380a3",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/ab19f4cbc543357183a20571f68380a3",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/ab19f4cbc543357183a20571f68380a3",
       "hash": "J_TSKdRAklv3IS1d__pF1Zayx7O7KQXJa4ObIIGh2-s",
       "fileExtension": ".png"
     },
     {
       "key": "d8b800c443b8972542883e0b9de2bdc6",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/d8b800c443b8972542883e0b9de2bdc6",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/d8b800c443b8972542883e0b9de2bdc6",
       "hash": "cIp5z1YbiipIUM4CVFhNOlIxBGvgj7f630tu39sxF4s",
       "fileExtension": ".png"
     },
     {
       "key": "412dd9275b6b48ad28f5e3d81bb1f626",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/412dd9275b6b48ad28f5e3d81bb1f626",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/412dd9275b6b48ad28f5e3d81bb1f626",
       "hash": "rPaRlXo7zOfRlYVtzpilzxTc4QvqKKpcELNVDAeOI7U",
       "fileExtension": ".png"
     },
     {
       "key": "017bc6ba3fc25503e5eb5e53826d48a8",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/017bc6ba3fc25503e5eb5e53826d48a8",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/017bc6ba3fc25503e5eb5e53826d48a8",
       "hash": "beyjK1a5f6H6h_rNaZa0bMRRkKVTQA5_698dIJMJm1c",
       "fileExtension": ".png"
     },
     {
       "key": "20e71bdf79e3a97bf55fd9e164041578",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/20e71bdf79e3a97bf55fd9e164041578",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/20e71bdf79e3a97bf55fd9e164041578",
       "hash": "78edo8TJffsVcb_2IClYqwUpxaox6DkmAFeLPjWdFEc",
       "fileExtension": ".png"
     },
     {
       "key": "98a4e3d00dbf5d65da99a69b38a7def2",
       "contentType": "application/xml",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/98a4e3d00dbf5d65da99a69b38a7def2",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/98a4e3d00dbf5d65da99a69b38a7def2",
       "hash": "5T8eafhi5ZX10RnAQoY_8qRE_kKZbSK7q4drMAc9D7o",
       "fileExtension": ".xml"
     },
     {
       "key": "9b5cb09b4e669ed0f28f3b3f2871a0a5",
       "contentType": "application/xml",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/9b5cb09b4e669ed0f28f3b3f2871a0a5",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/9b5cb09b4e669ed0f28f3b3f2871a0a5",
       "hash": "_aPxg66F5jvLznCnQnbqIgMyroQfdGw3CwsqtANVo1c",
       "fileExtension": ".xml"
     },
     {
       "key": "8500e3f5231630cd82a6ef215b03f5c8",
       "contentType": "audio/wav",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/8500e3f5231630cd82a6ef215b03f5c8",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/8500e3f5231630cd82a6ef215b03f5c8",
       "hash": "ntCE59EBsyQBb7qn7R8Gl7AIKJSYRi6ILHUUn2g9Kws",
       "fileExtension": ".wav"
     },
     {
       "key": "bbed723fa7335497e78eb2ca8f0d5d39",
       "contentType": "audio/wav",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/bbed723fa7335497e78eb2ca8f0d5d39",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/bbed723fa7335497e78eb2ca8f0d5d39",
       "hash": "fbS4YEbcJUtcmEVQhT7GCnU9OhN8geRNblRT-QtK6ZQ",
       "fileExtension": ".wav"
     },
     {
       "key": "60f1b9c5da9f549c2e0b4e6b2029eecd",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/60f1b9c5da9f549c2e0b4e6b2029eecd",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/60f1b9c5da9f549c2e0b4e6b2029eecd",
       "hash": "f_EvymJICmGH9TAseCoc7yB3u-KDny3rm1IjUQdEwVA",
       "fileExtension": ".png"
     },
     {
       "key": "b713934cbe62ae6eaab27510f7e5b16a",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/b713934cbe62ae6eaab27510f7e5b16a",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/b713934cbe62ae6eaab27510f7e5b16a",
       "hash": "F5ybbdQQgiNdPjyGoohp32DtAyP2GdcrXMD1qGV623Q",
       "fileExtension": ".png"
     },
     {
       "key": "eeae627ad571d543e463b614e766a72d",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/eeae627ad571d543e463b614e766a72d",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/eeae627ad571d543e463b614e766a72d",
       "hash": "IUPySTDuX1C1WNSW2UbeVLCxMiLkKRiWabXDvIrY560",
       "fileExtension": ".png"
     },
     {
       "key": "874f64da9a3e20d74a2d57714dbc810b",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/874f64da9a3e20d74a2d57714dbc810b",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/874f64da9a3e20d74a2d57714dbc810b",
       "hash": "QMM-e9bUMv28YrntB3JCdHPCK3XrYm1LuZ2-sS0fjV8",
       "fileExtension": ".png"
     },
     {
       "key": "c9e1b728db88df8c308ff13899d79e20",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/c9e1b728db88df8c308ff13899d79e20",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/c9e1b728db88df8c308ff13899d79e20",
       "hash": "LiOOz6lN0sT0AEuXYZjOnkEIBdIdfH_IZXwXdrDXUS4",
       "fileExtension": ".png"
     },
     {
       "key": "8ef8864d9580c9d279c39b210d414431",
       "contentType": "image/png",
-      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/490816941a67948db50d92e1275721e3dba17469/ota/3.2.4/releases/b4c48f56-0eaa-4e18-b332-2aecdb87904b/assets/8ef8864d9580c9d279c39b210d414431",
+      "url": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/e2f466cb24f7a1696fae763cd95db458788b769d/ota/3.2.4/releases/c8668123-33eb-409b-8a6d-6018eb3794b3/assets/8ef8864d9580c9d279c39b210d414431",
       "hash": "gfnFsyusJ2FFekmHURjGjyS-E5vdCDwf2wgpjMebQGw",
       "fileExtension": ".png"
     }
@@ -263,5 +263,5 @@
       "version": "3.2.4"
     }
   },
-  "signature": "sig=\"FvAeq5TsyfeE40+WY+Pf1gBkZqwi0wTRuTFcV0Ky7EX18CIMb4jDW5F7PntRsO1CSf1fweiUueRkKFwHMIn4g2kea7R2DOOvvCjEBUHRmSWWeQT/s1SN5wBMp2mH1Q2iXo4lLleUZMHcMJO64MZ2Ipaze1ar5+Wm9PH1OA9ifx7lFAV5f1UlsgsM03QB50gTgNfMewlabV/LeXXB7TYXZm02yiOcTIhPxtYmcpM1D4wizhyPtvl/ncKBjEs93WRoDJOJE+fjci9+LtHYasRIOVk4GuNfgiUt7bC3r5gLJH0+0jwV2pfItR/eMlJM5DreQbY4nOgRNa2TrdMUXVD1FQ==\", keyid=\"mosphere-2026\", alg=\"rsa-v1_5-sha256\""
+  "signature": "sig=\"Uw3veS1kw0Wf63hX3jTEJJz3loW/Wm8hLBryPbVftjqERyo5wG2Wg5dgtND2e33UOd6gVQa31YWJ2zBccwrAC997sZoQPtRgEucQ0Wohlyu/MqBrGBBXyDCfp1cJ1FnLDv0rdBLMCc58TQHkzz+REZdVsXbipIsjsFSy8n9eI966hlLFTFC+7gxM+TW80KBL8K0NpGHv4ZV2kacmJDiWeXOLhdDL+sB6QFadWrsVX1TC+ghRTEIHhDQ4EHwubSLx0D/x4OkGdFAsjn/bEIqW49quvR/jBITAjgeAqTxJzCnO/ZffKQgmS4wrfoYXFw0qJA0zyuA5T67GdJIBv8LlDw==\", keyid=\"mosphere-2026\", alg=\"rsa-v1_5-sha256\""
 }
