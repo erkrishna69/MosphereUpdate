@@ -1,27 +1,24 @@
-﻿{
-    "latestVersion":  "3.2.6",
-    "buildNumber":  51,
-    "mandatory":  false,
-    "updateType":  "minor",
-    "downloadUrl":  "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/apk/Mosphere-3.2.6.apk",
-    "fallbackUrls":  [
-
-                     ],
-    "sha256":  "10cb316fe8be497ba14a6b1daa13a99edd0acbbdba128d0ba9c2025b6e57da75",
-    "checksum":  "fdf990e7d551677a3649ae31406d8d29",
-    "fileSize":  42350718,
-    "releaseDate":  "2026-12-30T21:33:15.3515542Z",
-    "releaseNotes":  [
-                         "Share count deduplication \u0026 inbox synchronization fixes",
-                         "Feed \u0026 Hype Ranking v2.1 (video + photo, one-time own-post pin)",
-                         "Custom video thumbnail fix \u0026 full-screen profile swipe",
-                         "Aligned runtime 3.2.12-cpp-test for instant OTA compatibility"
-                     ],
-    "minSupportedVersion":  1,
-    "published":  true,
-    "downloadEnabled":  true,
-    "prerelease":  false,
-    "maintenance":  false,
-    "maintenanceMessage":  "",
-    "rolloutPercentage":  100
+{
+  "latestVersion": "3.2.7",
+  "buildNumber": 52,
+  "mandatory": false,
+  "updateType": "minor",
+  "downloadUrl": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/apk/Mosphere-3.2.7.apk",
+  "fallbackUrls": [],
+  "sha256": "7dd33bfeadc0f462eef5325e1051e67f0575f0227d63b734daa91b56d449c05a",
+  "checksum": "575d1409a9bf6b687a7c158d42ecd910",
+  "fileSize": 42351947,
+  "releaseDate": "2026-12-31T11:40:27.201Z",
+  "releaseNotes": [
+    "Message notifications appear without waiting for profile photos.",
+    "Follow requests and Activity update live, including after reconnecting.",
+    "More reliable notification registration and delivery across devices."
+  ],
+  "minSupportedVersion": 1,
+  "published": true,
+  "downloadEnabled": true,
+  "prerelease": false,
+  "maintenance": false,
+  "maintenanceMessage": "",
+  "rolloutPercentage": 100
 }
