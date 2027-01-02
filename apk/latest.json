@@ -1,18 +1,18 @@
 {
-  "latestVersion": "3.2.7",
-  "buildNumber": 52,
+  "latestVersion": "3.2.8",
+  "buildNumber": 53,
   "mandatory": false,
   "updateType": "minor",
-  "downloadUrl": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/apk/Mosphere-3.2.7.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/erkrishna69/MosphereUpdate/main/apk/Mosphere-3.2.8.apk",
   "fallbackUrls": [],
-  "sha256": "7dd33bfeadc0f462eef5325e1051e67f0575f0227d63b734daa91b56d449c05a",
-  "checksum": "575d1409a9bf6b687a7c158d42ecd910",
-  "fileSize": 42351947,
-  "releaseDate": "2026-12-31T11:40:27.201Z",
+  "sha256": "ef5ffa0abc7f6af2183a018e217140f3c52a5f58fe00bee2ff5acdfd4a773379",
+  "checksum": "15b6178bb36df8429494ce6faef07c9b",
+  "fileSize": 42396590,
+  "releaseDate": "2027-01-02T13:24:12.071Z",
   "releaseNotes": [
-    "Message notifications appear without waiting for profile photos.",
-    "Follow requests and Activity update live, including after reconnecting.",
-    "More reliable notification registration and delivery across devices."
+    "Post uploads can continue in the background and retry after a connection drops.",
+    "Preview video posts with your selected cover before sharing.",
+    "Improved video playback, draft recovery and protection against duplicate posts."
   ],
   "minSupportedVersion": 1,
   "published": true,
